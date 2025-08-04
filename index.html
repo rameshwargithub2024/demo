@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS Display Table Example</title>
+    <style>
+      .table {
+        display: table;
+        width: 80%;
+        border-collapse: collapse;
+        margin: 20px auto;
+        border: 1px solid #000;
+      }
+
+      .table-row {
+        display: table-row;
+      }
+
+      .table-cell {
+        display: table-cell;
+        border: 1px solid #000;
+        padding: 10px;
+        text-align: center;
+      }
+
+      .table-header {
+        font-weight: bold;
+        background-color: #f0f0f0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="table">
+      <div class="table-row table-header">
+        <div class="table-cell">Name</div>
+        <div class="table-cell">Age</div>
+        <div class="table-cell">Country</div>
+      </div>
+
+      <div class="table-row">
+        <div class="table-cell">John</div>
+        <div class="table-cell">25</div>
+        <div class="table-cell">USA</div>
+      </div>
+
+      <div class="table-row">
+        <div class="table-cell">Priya</div>
+        <div class="table-cell">28</div>
+        <div class="table-cell">India</div>
+      </div>
+
+      <div class="table-row">
+        <div class="table-cell">Ahmed</div>
+        <div class="table-cell">22</div>
+        <div class="table-cell">UAE</div>
+      </div>
+    </div>
+  </body>
+</html>
